@@ -185,4 +185,4 @@ MRR, Estimated ARR, GAAP revenue, Revenue run rate, New bookings in period, Cust
 
 ---
 
-*Shared by Cervin Ventures.*
+*Shared by Scott Brown.*
