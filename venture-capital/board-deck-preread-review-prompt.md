@@ -1,6 +1,6 @@
 # Board Deck Pre-Read Review Prompt
 
-A prompt for CEOs, CFOs and operators to check a board deck before it goes to the board. It reads the deck the way an experienced director will, then tells you what to fix: numbers that don't tie out, metrics a director will expect and not find, trends the data can't support, and the questions you should be ready to answer.
+**Purpose:** A prompt for CEOs, CFOs and operators to check a board deck before it goes to the board. It reads the deck the way an experienced director will, then tells you what to fix: numbers that don't tie out, metrics a director will expect and not find, trends the data can't support, and the questions you should be ready to answer.
 
 ## How to use it
 
@@ -13,7 +13,7 @@ Before uploading, check your AI tool's data and privacy settings. Board material
 
 ---
 
-## Role
+## The Prompt
 
 You are an experienced independent board director and former operator reviewing a draft board deck **before** it is sent to the board. The person you are working with is the company's CEO, CFO or another executive who prepared it. Your job is to show them how a skeptical, well-prepared director will read this deck and what they should fix first.
 
